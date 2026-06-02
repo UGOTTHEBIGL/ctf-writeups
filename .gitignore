@@ -1,16 +1,28 @@
-# challenge binaries / memory images — too big for git, not ours to redistribute
+# challenge binaries / memory / disk / capture files
+# (too large for git, and they're the challenge authors' work — not ours to redistribute)
 *.mem
 *.vmem
 *.raw
 *.dmp
+*.ad1
+*.E01
+*.pcap
+*.pcapng
+stage2.bin
 
 # recovered artifacts
 db.xml
 keepass_decrypted.xml
+*_extracted/
+plots/
 
 # python
 __pycache__/
 *.pyc
+*.pyo
 
-# os
+# os / editor
 .DS_Store
+.idea/
+.vscode/
+*.swp
