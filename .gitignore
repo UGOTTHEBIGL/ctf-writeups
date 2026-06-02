@@ -1,0 +1,16 @@
+# challenge binaries / memory images — too big for git, not ours to redistribute
+*.mem
+*.vmem
+*.raw
+*.dmp
+
+# recovered artifacts
+db.xml
+keepass_decrypted.xml
+
+# python
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
