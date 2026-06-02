@@ -7,6 +7,9 @@
 **Description:** *"can you find the online notes !?"*
 **Flag:** `THEM?!CTF{vol3_w1th_k33pass_cv3}`
 
+**Challenge file:** `sphinx.mem` (~1 GB) — distributed by the CTF, not redistributed here.
+SHA-256: `613a3d80a848f3649c1a07d1039d806ab249e8a662315421ec74db31d11d56fc`
+
 ---
 
 The challenge gives you a single file, `sphinx.mem`, a ~1 GB Windows memory image (a VMware snapshot

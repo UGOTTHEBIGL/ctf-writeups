@@ -6,6 +6,9 @@
 **Description:** *"Adooh cryptolocker nyerang laptop gwehj. Sekarang file di desktop ke encrypted semua. Before you get the flag, I want to apologize :("*
 **Flag:** `THEM?!CTF{momen_ketika_bikin_challenge_4jam_sebelum_mulai_._mana_lama_banget_lagi_boot_windowsnya}`
 
+**Challenge file:** `bite.ad1` (~788 MB) — distributed by the CTF, not redistributed here.
+SHA-256: `20898845d8f51c0a7ece54c9f70fe97c477d297068f5aef067ba405a834c806a`
+
 ---
 
 The challenge gives you `bite.ad1`, an 826 MB AccessData logical image, plus a netcat service at `45.130.164.173:30001` that quizzes you with ~35 forensics questions and only hands over the flag if you answer them all. So this is really a chain of mini-challenges: parse the AD1, recover artifacts, reverse the dropper + the Go ransomware it carries, decrypt one of the encrypted files on the desktop.

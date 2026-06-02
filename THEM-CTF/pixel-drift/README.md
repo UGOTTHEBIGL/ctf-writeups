@@ -6,6 +6,9 @@
 **Description:** *"This challenge will take a long time, so I suggest you try another challenge :)"*
 **Flag:** `THEM?!CTF{SH3_IS_S0_PERF3FCT_BL4H_BLAH_BL4H}`
 
+**Challenge file:** `output.pcapng` (~532 KB) — distributed by the CTF, not redistributed here.
+SHA-256: `afcfdf75be2bcdc6ffbf2be331dbc30e4c432f2c6ed0704d91aeb03137968475`
+
 ---
 
 You get a single `output.pcapng` (~545 KB, 3550 packets) and nothing else. It's all UDP on port
